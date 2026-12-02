@@ -1,6 +1,7 @@
 architecture/
 auth_info_baileys/
 node_modules/
+conectar-com-vm/
 
 .env
 utils.txt
